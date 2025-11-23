@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    background: #0d0d0d;
+    color: white;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 3px solid #00aaff;
+}
+
+/* TEXT */
+.subtitle {
+    color: #aaa;
+}
+
+/* BUTTONS */
+.buttons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.whatsapp {
+    background: #25D366;
+    color: black;
+}
+
+.instagram {
+    background: #E4405F;
+    color: white;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+/* SECTIONS */
+section {
+    padding: 30px 20px;
+    border-bottom: 1px solid #222;
+}
+
+h2 {
+    color: #00aaff;
+}
+
+/* ANIMATIONS */
+.fade-in {
+    animation: fadeIn 1.2s ease forwards;
+}
+
+.slide-up {
+    animation: slideUp 1.5s ease forwards;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes slideUp {
+    from {transform: translateY(30px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #666;
+}
+
+/* MOBILE FIX */
+@media (max-width: 600px) {
+    .buttons {
+        flex-direction: column;
+    }
+}
